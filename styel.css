@@ -1,0 +1,105 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    /* background-color: rgb(102, 98, 98); */
+}
+.navDiv{
+    /* border: 1px solid black; */
+    width: 100%;
+    height: 8rem;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    position: relative;
+
+}   
+.navDiv .name{
+    text-decoration: none;
+    margin-left: 1.5rem;
+    color: black;
+    font-size: 1rem;
+    font-weight: 400;
+    border: 1px solid goldenrod;
+    border-top:none;
+    border-left: none;
+    border-right: none;
+    
+}
+.navDiv .name:hover{
+    color: goldenrod;
+
+    
+}
+.navDiv .nav1{
+    /* border: 1px solid blue; */
+    width: 20%;
+    height: 2rem;
+    align-self: center;
+    text-align: end;
+}
+.navDiv .nav2{
+    /* border: 1px solid blue; */
+    width: 8%;
+    height: 100%;
+    position: absolute;
+    right: 40rem;
+}
+.nav2 img{
+    width: 100%;
+    height: 100%;
+}
+
+.navDiv .nav3{
+    /* border: 1px solid blue; */
+    width: 30%;
+    height: 0rem;
+    align-self: center;
+    position: absolute;
+    right: 1rem;
+}
+.navDiv .nav4{
+    /* border: 1px solid rgb(238, 17, 17); */
+    width: 7%;
+    height: 1.5rem;
+    position: absolute;
+    right: 4rem;
+    top: 1rem;
+}
+.navDiv .nav4 .logo{
+    color: goldenrod;
+    font-size: 1.2rem;
+}
+
+.secondDiv{
+    border: 1px solid rgb(255, 255, 255);
+    width: 100%;
+    height: 25rem;
+    background-color: white;
+    position: relative;
+}
+.secondDiv .pinkBg{
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 55vh;
+
+}
+.pinkBg img{
+    width: 100%;
+    height: 100%;
+    
+}
+.secondDiv .chocoImg{
+    position: absolute;
+    width: 50%;
+    /* border: 1px solid blue; */
+    right: 7rem;
+    top:    3rem;
+    height: 22rem;
+}
+.chocoImg img{
+    width: 100%;
+    height: 100%;
+}
